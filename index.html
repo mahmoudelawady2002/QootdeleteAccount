@@ -1,272 +1,143 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#176B50">
-
-  <title>Qoot - Account Deletion</title>
-
+  <meta name="description" content="صفحة طلب حذف حسابك وبياناتك من تطبيق قوتك Qootak.">
+  <title>Qootak | قوتك - Account Deletion</title>
   <style>
-    * {
-      box-sizing: border-box;
-    }
-
+    * { box-sizing: border-box; }
     body {
-      margin: 0;
-      padding: 25px 15px;
-      background: #f5f8f6;
-      color: #26352e;
-      font-family: Arial, sans-serif;
-      line-height: 1.8;
+      margin: 0; padding: 25px 15px; background: #f5f8f6;
+      color: #26352e; font-family: Arial, sans-serif; line-height: 1.8;
     }
-
     .container {
-      max-width: 750px;
-      margin: 25px auto;
-      padding: 35px;
-      background: #ffffff;
-      border-radius: 18px;
+      max-width: 750px; margin: 25px auto; padding: 35px;
+      background: #fff; border-radius: 18px;
       box-shadow: 0 5px 25px rgba(0,0,0,.06);
     }
-
     .logo {
-      text-align: center;
-      color: #176B50;
-      font-size: 34px;
-      font-weight: bold;
-      margin-bottom: 5px;
+      text-align: center; color: #176B50; font-size: 34px;
+      font-weight: bold; margin-bottom: 5px;
     }
-
-    .subtitle {
-      text-align: center;
-      color: #888;
-      margin-bottom: 30px;
-    }
-
-    h2 {
-      color: #176B50;
-      font-size: 22px;
-      margin-top: 28px;
-    }
-
-    p, li {
-      color: #536159;
-      font-size: 15px;
-    }
-
-    ul, ol {
-      padding-left: 25px;
-    }
-
-    a {
-      color: #176B50;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
+    .subtitle { text-align: center; color: #888; margin-bottom: 30px; }
+    h2 { color: #176B50; font-size: 22px; margin-top: 28px; }
+    p, li { color: #536159; font-size: 15px; }
+    ul, ol { padding-right: 25px; padding-left: 0; }
+    a { color: #176B50; text-decoration: none; font-weight: bold; }
     .notice {
-      padding: 18px;
-      background: #f0f7f3;
-      border-left: 4px solid #176B50;
-      border-radius: 8px;
-      margin: 20px 0;
+      padding: 18px; background: #f0f7f3; border-right: 4px solid #176B50;
+      border-radius: 8px; margin: 20px 0;
     }
-
-    .ar {
-      direction: rtl;
-      text-align: right;
-      border-top: 1px solid #eee;
-      margin-top: 40px;
-      padding-top: 25px;
-    }
-
-    .ar .notice {
-      border-left: none;
-      border-right: 4px solid #176B50;
-    }
-
+    .en { direction: ltr; text-align: left; border-top: 1px solid #eee; margin-top: 40px; padding-top: 25px; }
+    .en .notice { border-right: none; border-left: 4px solid #176B50; }
     footer {
-      text-align: center;
-      color: #999;
-      font-size: 13px;
-      margin-top: 40px;
-      padding-top: 20px;
-      border-top: 1px solid #eee;
+      text-align: center; color: #999; font-size: 13px; margin-top: 40px;
+      padding-top: 20px; border-top: 1px solid #eee;
     }
-
-    @media(max-width: 600px) {
-      .container {
-        padding: 22px;
-      }
-    }
+    @media(max-width: 600px) { .container { padding: 22px; } }
   </style>
 </head>
-
 <body>
+  <main class="container">
+    <div class="logo">Qootak | قوتك</div>
+    <p class="subtitle">طلب حذف الحساب</p>
 
-<div class="container">
-
-  <div class="logo">Qoot | قوت</div>
-
-  <p class="subtitle">
-    Account Deletion Request
-  </p>
-
-  <!-- English Section -->
-
-  <section>
-
-    <h2>Delete Your Account</h2>
-
-    <p>
-      We respect your privacy and are committed to protecting
-      your personal information.
-      If you wish to delete your Qoot account and associated
-      personal data, please follow the instructions below.
-    </p>
-
-    <h2>How to Request Account Deletion</h2>
-
-    <ol>
-      <li>
-        Contact our support team using the email address below.
-      </li>
-      <li>
-        Include your registered mobile phone number with
-        the country code.
-      </li>
-      <li>
-        Use "Account Deletion Request" as the email subject.
-      </li>
-      <li>
-        Our team will verify your identity and process
-        your deletion request.
-      </li>
-    </ol>
-
-    <h2>What Data Will Be Deleted?</h2>
-
-    <ul>
-      <li>Your Qoot user account.</li>
-      <li>Your personal profile information.</li>
-      <li>Your registered phone number and account details.</li>
-      <li>Other personal information that is no longer
-          required for legitimate purposes.</li>
-    </ul>
-
-    <div class="notice">
-      <strong>Important Information</strong>
+    <section>
+      <h2>حذف حسابك من تطبيق قوتك</h2>
       <p>
-        Certain transaction, payment, or financial records
-        may be retained when required by applicable laws
-        or for legitimate legal purposes.
+        نحن في تطبيق قوتك نحترم خصوصيتك ونلتزم بحماية معلوماتك الشخصية.
+        إذا كنت ترغب في حذف حسابك والبيانات الشخصية المرتبطة به، يرجى اتباع التعليمات التالية.
       </p>
-    </div>
 
-    <h2>Data Retention</h2>
+      <h2>كيفية طلب حذف الحساب</h2>
+      <ol>
+        <li>تواصل مع فريق الدعم عبر البريد الإلكتروني الموضح أدناه.</li>
+        <li>أرسل رقم هاتفك المسجل في التطبيق مع مفتاح الدولة.</li>
+        <li>اكتب "طلب حذف الحساب" في عنوان الرسالة.</li>
+        <li>سيقوم فريق الدعم بالتحقق من هويتك ومعالجة طلب الحذف.</li>
+      </ol>
 
-    <p>
-      We will process account deletion requests after
-      verifying the account owner's identity.
-      Information that is not required to be retained
-      will be deleted.
-      Certain records may be retained for the period
-      required by applicable laws.
-    </p>
+      <h2>ما البيانات التي سيتم حذفها؟</h2>
+      <ul>
+        <li>حسابك في تطبيق قوتك.</li>
+        <li>بيانات ملفك الشخصي.</li>
+        <li>رقم الهاتف المسجل وبيانات الحساب.</li>
+        <li>المعلومات الشخصية الأخرى التي لم تعد هناك حاجة للاحتفاظ بها.</li>
+      </ul>
 
-    <h2>Contact Us</h2>
+      <div class="notice">
+        <strong>معلومات مهمة</strong>
+        <p>
+          قد يتم الاحتفاظ ببعض سجلات المعاملات أو المدفوعات أو السجلات المالية
+          إذا كان ذلك مطلوباً بموجب الأنظمة والقوانين المعمول بها أو لأغراض قانونية مشروعة.
+        </p>
+      </div>
 
-    <p>
-      For account deletion requests or privacy questions,
-      please contact us:
-    </p>
-
-    <p>
-      <strong>Email:</strong>
-      <a href="mailto:techsaladfactory@gmail.com">
-        techsaladfactory@gmail.com
-      </a>
-    </p>
-
-  </section>
-
-  <!-- Arabic Section -->
-
-  <section class="ar">
-
-    <h2>حذف حسابك من تطبيق قوت</h2>
-
-    <p>
-      نحن في تطبيق قوت نحترم خصوصيتك ونلتزم بحماية
-      معلوماتك الشخصية.
-      إذا كنت ترغب في حذف حسابك والبيانات الشخصية
-      المرتبطة به، يرجى اتباع التعليمات التالية.
-    </p>
-
-    <h2>كيفية طلب حذف الحساب</h2>
-
-    <ol>
-      <li>
-        تواصل مع فريق الدعم عبر البريد الإلكتروني الموضح أدناه.
-      </li>
-      <li>
-        أرسل رقم هاتفك المسجل في التطبيق مع مفتاح الدولة.
-      </li>
-      <li>
-        اكتب "طلب حذف الحساب" في عنوان الرسالة.
-      </li>
-      <li>
-        سيقوم فريق الدعم بالتحقق من هويتك ومعالجة طلب الحذف.
-      </li>
-    </ol>
-
-    <h2>ما البيانات التي سيتم حذفها؟</h2>
-
-    <ul>
-      <li>حسابك في تطبيق قوت.</li>
-      <li>بيانات ملفك الشخصي.</li>
-      <li>رقم الهاتف المسجل وبيانات الحساب.</li>
-      <li>المعلومات الشخصية الأخرى التي لم تعد هناك حاجة للاحتفاظ بها.</li>
-    </ul>
-
-    <div class="notice">
-      <strong>معلومات مهمة</strong>
+      <h2>الاحتفاظ بالبيانات</h2>
       <p>
-        قد يتم الاحتفاظ ببعض سجلات المعاملات أو المدفوعات
-        أو السجلات المالية إذا كان ذلك مطلوباً بموجب
-        الأنظمة والقوانين المعمول بها أو لأغراض قانونية مشروعة.
+        تتم معالجة طلبات حذف الحساب بعد التحقق من هوية صاحب الحساب.
+        سيتم حذف البيانات التي لم تعد هناك حاجة للاحتفاظ بها، وقد يتم الاحتفاظ
+        ببعض السجلات للمدة التي تتطلبها الأنظمة والقوانين المعمول بها.
       </p>
-    </div>
 
-    <h2>الاحتفاظ بالبيانات</h2>
+      <h2>تواصل معنا</h2>
+      <p>لطلب حذف حسابك أو للاستفسار عن الخصوصية، يرجى مراسلتنا على:</p>
+      <p>
+        <strong>البريد الإلكتروني:</strong>
+        <a href="mailto:techsaladfactory@gmail.com">techsaladfactory@gmail.com</a>
+      </p>
+    </section>
 
-    <p>
-      تتم معالجة طلبات حذف الحساب بعد التحقق من هوية صاحب الحساب.
-      سيتم حذف البيانات التي لم تعد هناك حاجة للاحتفاظ بها،
-      وقد يتم الاحتفاظ ببعض السجلات للمدة التي تتطلبها
-      الأنظمة والقوانين المعمول بها.
-    </p>
+    <section class="en" lang="en">
+      <h2>Delete Your Account</h2>
+      <p>
+        We respect your privacy and are committed to protecting your personal information.
+        If you wish to delete your Qootak account and associated personal data, please follow
+        the instructions below.
+      </p>
 
-    <h2>تواصل معنا</h2>
-<p>
-لطلب حذف حسابك، يرجى مراسلتنا على:
-</p>
+      <h2>How to Request Account Deletion</h2>
+      <ol>
+        <li>Contact our support team using the email address below.</li>
+        <li>Include your registered mobile phone number with the country code.</li>
+        <li>Use "Account Deletion Request" as the email subject.</li>
+        <li>Our team will verify your identity and process your deletion request.</li>
+      </ol>
 
-<p>
-<strong>البريد الإلكتروني:</strong>
-<a href="mailto:YOUR_SUPPORT_EMAIL">
-techsaladfactory@gmail.com
-</a>
-</p>
+      <h2>What Data Will Be Deleted?</h2>
+      <ul>
+        <li>Your Qootak user account.</li>
+        <li>Your personal profile information.</li>
+        <li>Your registered phone number and account details.</li>
+        <li>Other personal information that is no longer required for legitimate purposes.</li>
+      </ul>
 
-</div>
+      <div class="notice">
+        <strong>Important Information</strong>
+        <p>
+          Certain transaction, payment, or financial records may be retained when required
+          by applicable laws or for legitimate legal purposes.
+        </p>
+      </div>
 
-<footer>
-© 2026 Qoot. All Rights Reserved.
-</footer>
+      <h2>Data Retention</h2>
+      <p>
+        We will process account deletion requests after verifying the account owner's identity.
+        Information that is not required to be retained will be deleted. Certain records may
+        be retained for the period required by applicable laws.
+      </p>
 
-</div>
+      <h2>Contact Us</h2>
+      <p>For account deletion requests or privacy questions, please contact us:</p>
+      <p>
+        <strong>Email:</strong>
+        <a href="mailto:techsaladfactory@gmail.com">techsaladfactory@gmail.com</a>
+      </p>
+    </section>
 
+    <footer>© 2026 Qootak | قوتك. جميع الحقوق محفوظة.</footer>
+  </main>
 </body>
 </html>
